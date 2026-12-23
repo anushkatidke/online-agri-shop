@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register | Online Agri Shop</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .register-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 85vh;
+        }
+
+        .register-box {
+            background: white;
+            padding: 30px;
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+            text-align: center;
+        }
+
+        .register-box img {
+            width: 80px;
+            margin-bottom: 10px;
+        }
+
+        .register-box h2 {
+            margin-bottom: 20px;
+            color: #2e7d32;
+        }
+
+        .register-box input,
+        .register-box select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        .register-box button {
+            background: #2e7d32;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 10px;
+        }
+
+        .register-box button:hover {
+            background: #1b5e20;
+        }
+
+        .register-box p {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .register-box a {
+            color: #2e7d32;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌾 Online Agri Shop</h1>
+</header>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="register-container">
+    <div class="register-box">
+
+        <img src="https://cdn-icons-png.flaticon.com/512/2922/2922510.png">
+
+        <h2>Create Account</h2>
+
+        <input type="text" placeholder="Enter Full Name" required>
+        <input type="email" placeholder="Enter Email" required>
+        <input type="password" placeholder="Create Password" required>
+
+        <select>
+            <option>Select User Type</option>
+            <option>Farmer</option>
+            <option>Customer</option>
+        </select>
+
+        <button>Register</button>
+
+        <p>Already have an account? <a href="login.html">Login</a></p>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Online Agri Shop | College Project</p>
+</footer>
+
+</body>
+</html>
